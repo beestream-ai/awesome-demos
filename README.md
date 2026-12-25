@@ -66,7 +66,6 @@ For recordings of eighteen of them on one page, see [java-gpu-ai-demos](https://
 - [Spring AI agents on a GPU](https://github.com/mikepapadim/spring-ai-gpu-on-jvm-jitllm) - An agent playground where a router picks between a JVM Doctor, a Code Reviewer and a JEP Librarian, with tools, RAG and MCP. *TornadoVM, jitLLM, Spring AI.*
 - [jitLLM + Spring AI examples](https://github.com/mikepapadim/jitllm-spring-ai-examples) - Seven small examples on local GGUF models: chat, streaming, system prompts, memory, tool calling, structured output and reasoning. *TornadoVM, jitLLM, Spring AI.*
 - [System One + System Two](https://github.com/mikepapadim/jitllm-jev-demo) - A conference help desk where one model triages each message with typed decisions, and drafts replies only where appropriate. *TornadoVM, jitLLM.*
-- [llama2.tornadovm.java](https://github.com/mikepapadim/llama2.tornadovm.java) - Llama2.java extended with the Vector API and GPU acceleration. *TornadoVM.*
 
 ## CUDA from Java
 
