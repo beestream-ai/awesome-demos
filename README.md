@@ -4,31 +4,87 @@
 
 These demos are made with [TornadoVM](https://github.com/beehive-lab/TornadoVM), which compiles Java for the GPU while the program runs, and with the projects of the [Beestream](https://beestream.ai) stack [built on top of it](#the-projects-behind-the-demos).
 
+## All demos at a glance
+
+Click a picture to open the project. The commands that start them are [further down](#one-command-demos).
+
 <table>
 <tr>
-<td width="33%"><a href="https://github.com/kotselidis/our-juniverse"><img src="https://raw.githubusercontent.com/kotselidis/our-juniverse/main/media/hands.jpg" alt="Two hands made of stars, turning Saturn"></a><br><b>Our Juniverse</b></td>
-<td width="33%"><a href="https://github.com/mikepapadim/tower-catch"><img src="https://raw.githubusercontent.com/mikepapadim/tower-catch/main/media/page.jpg" alt="A rocket comes down to the tower, with green lines for its possible futures"></a><br><b>Tower Catch</b></td>
-<td width="33%"><a href="https://github.com/kotselidis/planets-heartbeat"><img src="https://raw.githubusercontent.com/kotselidis/planets-heartbeat/main/media/live.jpg" alt="The Earth as a glass ball with waves inside"></a><br><b>The Planet's Heartbeat</b></td>
+<td width="33%" valign="top"><a href="https://github.com/kotselidis/our-juniverse"><img src="media/our-juniverse.jpg" alt="Our Juniverse"></a><br><b><a href="https://github.com/kotselidis/our-juniverse">Our Juniverse</a></b><br>The real solar system as it stands tonight, from the Big Bang to the end of the Sun<br><sub>TornadoVM, jinfer, Quarkus</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/tower-catch"><img src="media/tower-catch.jpg" alt="Tower Catch"></a><br><b><a href="https://github.com/mikepapadim/tower-catch">Tower Catch</a></b><br>Launch a Starship and catch both stages with the arms of the tower<br><sub>TornadoVM, jitNN, jinfer, Quarkus</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/kotselidis/edit-the-universe"><img src="media/edit-the-universe.jpg" alt="Edit the Universe"></a><br><b><a href="https://github.com/kotselidis/edit-the-universe">Edit the Universe</a></b><br>Rewrite the law of gravity in Java while 800,000 stars obey it<br><sub>TornadoVM, jitLLM, Quarkus</sub></td>
 </tr>
 <tr>
-<td width="33%"><a href="https://github.com/kotselidis/what-if"><img src="https://raw.githubusercontent.com/kotselidis/what-if/main/media/split.jpg" alt="Two islands at night, side by side"></a><br><b>What If? The Cookie Island</b></td>
-<td width="33%"><a href="https://github.com/kotselidis/edit-the-universe"><img src="https://raw.githubusercontent.com/kotselidis/edit-the-universe/main/media/collision.jpg" alt="Two galaxies collide, in four pictures"></a><br><b>Edit the Universe</b></td>
-<td width="33%"><a href="https://github.com/kotselidis/a-brain-in-a-jar"><img src="https://raw.githubusercontent.com/kotselidis/a-brain-in-a-jar/main/media/sugar.jpg" alt="The brain of a fly, lit up by the taste of sugar"></a><br><b>A Brain in a JAR</b></td>
+<td width="33%" valign="top"><a href="https://github.com/kotselidis/planets-heartbeat"><img src="media/planets-heartbeat.jpg" alt="The Planet's Heartbeat"></a><br><b><a href="https://github.com/kotselidis/planets-heartbeat">The Planet's Heartbeat</a></b><br>Live earthquakes, found by a neural network, run through a glass Earth<br><sub>TornadoVM, jitNN, Quarkus</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/next-strike"><img src="media/next-strike.jpg" alt="Next Strike"></a><br><b><a href="https://github.com/mikepapadim/next-strike">Next Strike</a></b><br>Where lightning will strike within the hour, in a storm over Athens<br><sub>TornadoVM, jitNN, Quarkus</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/rain-ahead"><img src="media/rain-ahead.jpg" alt="Rain Ahead"></a><br><b><a href="https://github.com/mikepapadim/rain-ahead">Rain Ahead</a></b><br>Eight possible next hours of rain, imagined from the radar<br><sub>TornadoVM, jitNN, Quarkus</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/inferno4j"><img src="media/inferno4j.jpg" alt="Inferno4j"></a><br><b><a href="https://github.com/mikepapadim/inferno4j">Inferno4j</a></b><br>An old-school shooter in which every picture is ray traced<br><sub>TornadoVM, jitNN, Quarkus</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/dream-arcade"><img src="media/dream-arcade.jpg" alt="Dream Arcade"></a><br><b><a href="https://github.com/mikepapadim/dream-arcade">Dream Arcade</a></b><br>A brick game without a game: a neural network makes up every frame<br><sub>TornadoVM, jitNN, Quarkus</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/kotselidis/what-if"><img src="media/what-if.jpg" alt="What If? The Cookie Island"></a><br><b><a href="https://github.com/kotselidis/what-if">What If? The Cookie Island</a></b><br>Change a rule, and compare two histories of eight million monsters<br><sub>TornadoVM, Apache Iceberg, jitSQL, jitCast, jitLLM, Quarkus</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/kotselidis/beat-the-machine"><img src="media/beat-the-machine.jpg" alt="Beat the Machine"></a><br><b><a href="https://github.com/kotselidis/beat-the-machine">Beat the Machine</a></b><br>Draw how a line goes on, against four forecasting models<br><sub>TornadoVM, jitCast, Quarkus</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/jhive"><img src="media/jhive.jpg" alt="jHive"></a><br><b><a href="https://github.com/mikepapadim/jhive">jHive</a></b><br>A million glowing dots that a whole room moves together<br><sub>TornadoVM, jitNN, jinfer, LangChain4j, Quarkus</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/kotselidis/a-brain-in-a-jar"><img src="media/a-brain-in-a-jar.jpg" alt="A Brain in a JAR"></a><br><b><a href="https://github.com/kotselidis/a-brain-in-a-jar">A Brain in a JAR</a></b><br>Every neuron of a fruit fly, and what happens when it tastes sugar<br><sub>TornadoVM, Quarkus</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/learn-to-walk"><img src="media/learn-to-walk.jpg" alt="Learn to Walk"></a><br><b><a href="https://github.com/mikepapadim/learn-to-walk">Learn to Walk</a></b><br>Paint a body out of muscles and watch it learn to walk<br><sub>TornadoVM, jitNN, Quarkus</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/living-pictures"><img src="media/living-pictures.jpg" alt="Living Pictures"></a><br><b><a href="https://github.com/mikepapadim/living-pictures">Living Pictures</a></b><br>Creatures that grow from a single cell, and heal when you cut them<br><sub>TornadoVM, jitNN, Quarkus</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/darkroom"><img src="media/darkroom.jpg" alt="Darkroom"></a><br><b><a href="https://github.com/mikepapadim/darkroom">Darkroom</a></b><br>Describe a photograph and watch it develop<br><sub>TornadoVM, jitNN, jinfer, LangChain4j, Quarkus</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/cut-me-a-trailer"><img src="media/cut-me-a-trailer.jpg" alt="Cut Me a Trailer"></a><br><b><a href="https://github.com/mikepapadim/cut-me-a-trailer">Cut Me a Trailer</a></b><br>Name a mood, and a real film gets a trailer for it<br><sub>TornadoVM, jitNN, jitLLM, jinfer, LangChain4j, Quarkus</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/hologram"><img src="media/hologram.jpg" alt="Hologram"></a><br><b><a href="https://github.com/mikepapadim/hologram">Hologram</a></b><br>Your webcam in 3D, from one ordinary camera<br><sub>TornadoVM, jitNN, Quarkus</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/shape-the-wind"><img src="media/shape-the-wind.jpg" alt="Shape the Wind"></a><br><b><a href="https://github.com/mikepapadim/shape-the-wind">Shape the Wind</a></b><br>Draw anything, and let a neural network make it slip through the wind<br><sub>TornadoVM, jitNN, Quarkus</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/doodle-search"><img src="media/doodle-search.jpg" alt="Doodle Search"></a><br><b><a href="https://github.com/mikepapadim/doodle-search">Doodle Search</a></b><br>Your drawing, compared with a million doodles in a millisecond<br><sub>TornadoVM, jitNN, Micronaut</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/finish-my-doodle"><img src="media/finish-my-doodle.jpg" alt="Finish My Doodle"></a><br><b><a href="https://github.com/mikepapadim/finish-my-doodle">Finish My Doodle</a></b><br>Draw a circle, say "cat", and get twelve cats<br><sub>TornadoVM, jitNN, Quarkus</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/spot-the-flaw"><img src="media/spot-the-flaw.jpg" alt="Spot the Flaw"></a><br><b><a href="https://github.com/mikepapadim/spot-the-flaw">Spot the Flaw</a></b><br>Finds bad parts on a belt after seeing only eight good ones<br><sub>TornadoVM, jitNN, Quarkus</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/any-city"><img src="media/any-city.jpg" alt="Any City"></a><br><b><a href="https://github.com/mikepapadim/any-city">Any City</a></b><br>Name a city and see it rise in light, with sun and shadow<br><sub>TornadoVM, Hardwood, jitNN, jinfer, Quarkus</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/ask-the-city"><img src="media/ask-the-city.jpg" alt="Ask the City"></a><br><b><a href="https://github.com/mikepapadim/ask-the-city">Ask the City</a></b><br>Ask a year of New York taxi trips a question in plain words<br><sub>TornadoVM, jitLLM, LangChain4j, Quarkus</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/talk-of-the-sky"><img src="media/talk-of-the-sky.jpg" alt="Talk of the Sky"></a><br><b><a href="https://github.com/mikepapadim/talk-of-the-sky">Talk of the Sky</a></b><br>What people write on Bluesky right now, as a night sky<br><sub>TornadoVM, jitNN, Quarkus</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/kotselidis/big-jar-bang"><img src="media/big-jar-bang.jpg" alt="Big Jar Bang"></a><br><b><a href="https://github.com/kotselidis/big-jar-bang">Big Jar Bang</a></b><br>The first milliseconds of a Java virtual machine, as a universe<br><sub>TornadoVM, jinfer, Quarkus</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/watch-it-learn"><img src="media/watch-it-learn.jpg" alt="Watch It Learn"></a><br><b><a href="https://github.com/mikepapadim/watch-it-learn">Watch It Learn</a></b><br>Two neural networks learn a picture by heart while you watch<br><sub>TornadoVM, jitNN, Quarkus</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/boundary-battle"><img src="media/boundary-battle.jpg" alt="Boundary Battle"></a><br><b><a href="https://github.com/mikepapadim/boundary-battle">Boundary Battle</a></b><br>Six methods of machine learning colour in your dots<br><sub>TornadoVM, jitNN, Quarkus</sub></td>
 </tr>
 </table>
 
-## Where to start
+### For developers
 
-| You have | Try first |
-|---|---|
-| A Mac with Apple silicon | [Our Juniverse](https://github.com/kotselidis/our-juniverse), or [Inferno4j](https://github.com/mikepapadim/inferno4j) if you want to shoot something |
-| Linux with an NVIDIA GPU | [Tower Catch](https://github.com/mikepapadim/tower-catch) or [Dream Arcade](https://github.com/mikepapadim/dream-arcade) |
-| No GPU | [The map of 70,000 images](https://mikepapadim.github.io/tornadovm-cuda-stack/map/), in your browser, or [jHive](https://github.com/mikepapadim/jhive) with `--cpu` |
-| A room full of people | [Beat the Machine](https://github.com/kotselidis/beat-the-machine) or [jHive](https://github.com/mikepapadim/jhive) |
-| Only a few minutes | [The recordings of twenty demos](https://github.com/mikepapadim/java-gpu-ai-demos) on one page |
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/ask-java"><img src="media/ask-java.jpg" alt="Ask Java"></a><br><b><a href="https://github.com/mikepapadim/ask-java">Ask Java</a></b><br>Answers questions about Java, with the JEPs they are based on<br><sub>jitLLM, JVector, LangChain4j, Quarkus</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/spring-ai-gpu-on-jvm-jitllm"><img src="media/spring-ai-agents.jpg" alt="Spring AI agents on a GPU"></a><br><b><a href="https://github.com/mikepapadim/spring-ai-gpu-on-jvm-jitllm">Spring AI agents on a GPU</a></b><br>Three agents that examine the JVM, run code and look up JEPs<br><sub>jitLLM, Spring AI</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/jitllm-jev-demo"><img src="media/system-one-two.jpg" alt="System One + System Two"></a><br><b><a href="https://github.com/mikepapadim/jitllm-jev-demo">System One + System Two</a></b><br>A help desk that decides first and writes second<br><sub>jitLLM</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/tornadovm-cuda-stack"><img src="media/cuda-stack.jpg" alt="The CUDA stack from Java"></a><br><b><a href="https://github.com/mikepapadim/tornadovm-cuda-stack">The CUDA stack from Java</a></b><br>70,000 images sort themselves, and 20 NVIDIA features are checked<br><sub>TornadoVM, NVIDIA CUDA</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/tornadovm-devoxx2026-cuda-demos"><img src="media/cuda-demos.jpg" alt="TornadoVM on NVIDIA CUDA"></a><br><b><a href="https://github.com/mikepapadim/tornadovm-devoxx2026-cuda-demos">TornadoVM on NVIDIA CUDA</a></b><br>23 demos, each next to the same kernel in CUDA C++<br><sub>TornadoVM, NVIDIA CUDA</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/tornadovm-mathdx-tile-demo"><img src="media/mathdx-tile.jpg" alt="Java × MathDx Tile"></a><br><b><a href="https://github.com/mikepapadim/tornadovm-mathdx-tile-demo">Java × MathDx Tile</a></b><br>NVIDIA's math libraries inside Java kernels, raced against C++<br><sub>TornadoVM, NVIDIA MathDx</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/tornadovm-tcirviz"><img src="media/tcirviz.jpg" alt="tcirviz"></a><br><b><a href="https://github.com/mikepapadim/tornadovm-tcirviz">tcirviz</a></b><br>Watch a Java kernel become GPU code, stage by stage<br><sub>TornadoVM</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/tornadovm-cuda-debugger"><img src="media/cuda-debugger.jpg" alt="TornadoVM CUDA debugger"></a><br><b><a href="https://github.com/mikepapadim/tornadovm-cuda-debugger">TornadoVM CUDA debugger</a></b><br>Stop inside a running kernel and look at a single GPU thread<br><sub>TornadoVM, NVIDIA CUDA</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/tornadovm-bytecode-analyzer"><img src="media/bytecode-analyzer.jpg" alt="TornadoVM Bytecode Analyzer"></a><br><b><a href="https://github.com/mikepapadim/tornadovm-bytecode-analyzer">TornadoVM Bytecode Analyzer</a></b><br>See how data moves between tasks<br><sub>TornadoVM</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/TornadoVMPulse"><img src="media/pulse.jpg" alt="TornadoVMPulse"></a><br><b><a href="https://github.com/mikepapadim/TornadoVMPulse">TornadoVMPulse</a></b><br>The profiler's log as charts of time, copies, memory and power<br><sub>TornadoVM</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/kernel_analyzer_tornadovm"><img src="media/kernel-analyzer.jpg" alt="Kernel Static Analyzer"></a><br><b><a href="https://github.com/mikepapadim/kernel_analyzer_tornadovm">Kernel Static Analyzer</a></b><br>What may slow down an OpenCL kernel, without running it<br><sub>OpenCL</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/demoDevoxx"><img src="media/devoxx-belgium.jpg" alt="Devoxx Belgium 2026"></a><br><b><a href="https://github.com/mikepapadim/demoDevoxx">Devoxx Belgium 2026</a></b><br>The demos of the talk, one script for each part<br><sub>TornadoVM, jitLLM, NVIDIA CUDA</sub></td>
+</tr>
+</table>
 
 ## Contents
 
+- [All demos at a glance](#all-demos-at-a-glance)
+  - [For developers](#for-developers)
 - [One-command demos](#one-command-demos)
   - [Space, sky and Earth](#space-sky-and-earth)
   - [Games and living things](#games-and-living-things)
@@ -384,7 +440,7 @@ The older ones need the TornadoVM version of their time.
 
 ## Contributing
 
-Built something with one of these projects? Open a pull request that adds it to the section that fits. Say in two or three sentences what people see and what they can do, then where you tested it, what it downloads, and which projects it uses.
+Built something with one of these projects? Open a pull request that adds it to the section that fits. Say in two or three sentences what people see and what they can do, then where you tested it, what it downloads, and which projects it uses. If it has a page to look at, add a tile too: a picture of 640 × 360 in `media/`.
 
 ## License
 
