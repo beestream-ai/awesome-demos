@@ -56,6 +56,7 @@ Click a picture to open the project. The commands that start them are [further d
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="https://github.com/mikepapadim/boundary-battle"><img src="media/boundary-battle.jpg" alt="Boundary Battle"></a><br><b><a href="https://github.com/mikepapadim/boundary-battle">Boundary Battle</a></b><br>Six methods of machine learning colour in your dots<br><sub>TornadoVM, jitNN, Quarkus</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/tiny-digits"><img src="media/tiny-digits.jpg" alt="Tiny Digits"></a><br><b><a href="https://github.com/mikepapadim/tiny-digits">Tiny Digits</a></b><br>One short Java method that reads your handwriting<br><sub>TornadoVM, jitNN, Quarkus</sub></td>
 </tr>
 </table>
 
@@ -375,6 +376,15 @@ jbang battle@mikepapadim/boundary-battle
 ```
 
 <sub>**Linux + NVIDIA** · TornadoVM, jitNN, Quarkus</sub>
+
+**[Tiny Digits](https://github.com/mikepapadim/tiny-digits)**<br>
+Draw a digit, and one Java method of 356 bytes reads it. All that it has learned is a text of 90 letters inside the method, and it reads 94% of the MNIST test digits right. Point at a letter to see what it looks at, or let the GPU find a new text: 4,096 random ones learn to read while you watch.
+
+```bash
+jbang tiny@mikepapadim/tiny-digits
+```
+
+<sub>**Linux + NVIDIA** · 11 MB for the first search · TornadoVM, jitNN, Quarkus</sub>
 
 ## Minecraft mod
 
