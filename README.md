@@ -51,7 +51,10 @@ Click a picture to open the project. The commands that start them are [further d
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="https://github.com/kotselidis/big-jar-bang"><img src="media/big-jar-bang.jpg" alt="Big Jar Bang"></a><br><b><a href="https://github.com/kotselidis/big-jar-bang">Big Jar Bang</a></b><br>The first milliseconds of a Java virtual machine, as a universe<br><sub>TornadoVM, jinfer, Quarkus</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/kotselidis/baby1948"><img src="media/baby1948.jpg" alt="Baby1948"></a><br><b><a href="https://github.com/kotselidis/baby1948">Baby1948</a></b><br>Program the computer of 1948, then zoom out to a million of them<br><sub>TornadoVM, jinfer, Quarkus</sub></td>
 <td width="33%" valign="top"><a href="https://github.com/mikepapadim/watch-it-learn"><img src="media/watch-it-learn.jpg" alt="Watch It Learn"></a><br><b><a href="https://github.com/mikepapadim/watch-it-learn">Watch It Learn</a></b><br>Two neural networks learn a picture by heart while you watch<br><sub>TornadoVM, jitNN, Quarkus</sub></td>
+</tr>
+<tr>
 <td width="33%" valign="top"><a href="https://github.com/mikepapadim/boundary-battle"><img src="media/boundary-battle.jpg" alt="Boundary Battle"></a><br><b><a href="https://github.com/mikepapadim/boundary-battle">Boundary Battle</a></b><br>Six methods of machine learning colour in your dots<br><sub>TornadoVM, jitNN, Quarkus</sub></td>
 </tr>
 </table>
@@ -346,6 +349,15 @@ jbang bigjarbang@kotselidis/big-jar-bang
 
 <sub>**Mac** · up to 164 MB for the narrator · TornadoVM, jinfer, Quarkus</sub>
 
+**[Baby1948](https://github.com/kotselidis/baby1948)**<br>
+The Manchester Baby of 1948 was the first computer that ran a program from its own memory: 32 lines with 32 bits, on a round green screen. Write your own program for it, with a tutorial and a narrator. Then zoom out to a million of them, all running on your GPU, and let them show your webcam.
+
+```bash
+jbang baby1948@kotselidis/baby1948
+```
+
+<sub>**Mac** · 164 MB for the narrator · TornadoVM, jinfer, Quarkus</sub>
+
 **[Watch It Learn](https://github.com/mikepapadim/watch-it-learn)**<br>
 Two neural networks learn the same picture by heart while you watch. Only the shape of their neurons differs, yet one draws the foam on the Great Wave, and the other stays a blur. Try it with a picture of your own.
 
@@ -444,4 +456,4 @@ Built something with one of these projects? Open a pull request that adds it to 
 
 ## License
 
-This list is under the [Apache License 2.0](LICENSE). Each demo has its own license; see its repository.
+This list is under the [Apache License 2.0](LICENSE). Each demo has its own license; see its repository. The picture of Baby1948 contains a [photo of the replica in Manchester](https://commons.wikimedia.org/wiki/File:SSEM_Manchester_museum_close_up.jpg) by Parrot of Doom, changed, and is under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
