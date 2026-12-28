@@ -52,6 +52,7 @@ For recordings of eighteen of them on one page, see [java-gpu-ai-demos](https://
 
 ### Live data and maps
 
+- [The Planet's Heartbeat](https://github.com/kotselidis/planets-heartbeat) - The Earth as a ball of glass that trembles with the live signals of 330 seismic stations. A neural network listens to all of them and finds earthquakes, and you see the waves run through the planet. Or replay Japan 2011. Needs a Mac with Apple silicon. *TornadoVM, jitNN, Quarkus.*<br>`jbang heartbeat@kotselidis/planets-heartbeat`
 - [Ask the City](https://github.com/mikepapadim/ask-the-city) - Ask a year of New York taxi trips a question in your own words, and a 3D map answers from 43 million trips. *TornadoVM, jitLLM, LangChain4j, Quarkus.*<br>`jbang city@mikepapadim/ask-the-city`
 - [Next Strike](https://github.com/mikepapadim/next-strike) - Where will lightning strike in the next hour? A neural network marks it on a 3D globe, for a recorded thunderstorm over Athens. *TornadoVM, jitNN, Quarkus.*<br>`jbang strike@mikepapadim/next-strike`
 - [Rain Ahead](https://github.com/mikepapadim/rain-ahead) - Pick a storm, or the radar of right now, and a neural network imagines eight possible next hours of rain. *TornadoVM, jitNN, Quarkus.*<br>`jbang rain@mikepapadim/rain-ahead`
