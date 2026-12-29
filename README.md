@@ -59,6 +59,9 @@ Click a picture to open the project. The commands that start them are [further d
 <td width="33%" valign="top"><a href="https://github.com/mikepapadim/boundary-battle"><img src="media/boundary-battle.jpg" alt="Boundary Battle"></a><br><b><a href="https://github.com/mikepapadim/boundary-battle">Boundary Battle</a></b><br>Six methods of machine learning colour in your dots<br><sub>TornadoVM, jitNN, Quarkus</sub></td>
 <td width="33%" valign="top"><a href="https://github.com/mikepapadim/tiny-digits"><img src="media/tiny-digits.jpg" alt="Tiny Digits"></a><br><b><a href="https://github.com/mikepapadim/tiny-digits">Tiny Digits</a></b><br>One short Java method that reads your handwriting<br><sub>TornadoVM, jitNN, Quarkus</sub></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/kotselidis/six-hops"><img src="media/six-hops.jpg" alt="Six Hops"></a><br><b><a href="https://github.com/kotselidis/six-hops">Six Hops</a></b><br>Ask for something, and fly along the way a vector search takes to find it<br><sub>TornadoVM, JVector, jitNN, Quarkus</sub></td>
+</tr>
 </table>
 
 ### For developers
@@ -395,6 +398,15 @@ jbang tiny@mikepapadim/tiny-digits
 ```
 
 <sub>**Linux + NVIDIA** · 11 MB for the first search · TornadoVM, jitNN, Quarkus</sub>
+
+**[Six Hops](https://github.com/kotselidis/six-hops)**<br>
+A vector search looks at almost nothing, and here you see how. 224,482 Wikipedia articles link themselves into a graph while you watch. Then type a sentence, and fly from article to article along the way that the search takes. Start at any star, and switch the work between the CPU and the GPU.
+
+```bash
+jbang hops@kotselidis/six-hops
+```
+
+<sub>**Mac** · 746 MB at the first start · TornadoVM, JVector, jitNN, Quarkus</sub>
 
 ## Minecraft mod
 
