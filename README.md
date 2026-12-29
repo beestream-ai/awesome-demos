@@ -46,15 +46,16 @@ Click a picture to open the project. The commands that start them are [further d
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="https://github.com/mikepapadim/any-city"><img src="media/any-city.jpg" alt="Any City"></a><br><b><a href="https://github.com/mikepapadim/any-city">Any City</a></b><br>Name a city and see it rise in light, with sun and shadow<br><sub>TornadoVM, Hardwood, jitNN, jinfer, Quarkus</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/kotselidis/manchester"><img src="media/manchester.jpg" alt="Manchester since 1650"></a><br><b><a href="https://github.com/kotselidis/manchester">Manchester since 1650</a></b><br>Drive through the streets of one city, today and in 1889<br><sub>TornadoVM, jitNN, jinfer, Quarkus</sub></td>
 <td width="33%" valign="top"><a href="https://github.com/mikepapadim/ask-the-city"><img src="media/ask-the-city.jpg" alt="Ask the City"></a><br><b><a href="https://github.com/mikepapadim/ask-the-city">Ask the City</a></b><br>Ask a year of New York taxi trips a question in plain words<br><sub>TornadoVM, jitLLM, LangChain4j, Quarkus</sub></td>
-<td width="33%" valign="top"><a href="https://github.com/mikepapadim/talk-of-the-sky"><img src="media/talk-of-the-sky.jpg" alt="Talk of the Sky"></a><br><b><a href="https://github.com/mikepapadim/talk-of-the-sky">Talk of the Sky</a></b><br>What people write on Bluesky right now, as a night sky<br><sub>TornadoVM, jitNN, Quarkus</sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/talk-of-the-sky"><img src="media/talk-of-the-sky.jpg" alt="Talk of the Sky"></a><br><b><a href="https://github.com/mikepapadim/talk-of-the-sky">Talk of the Sky</a></b><br>What people write on Bluesky right now, as a night sky<br><sub>TornadoVM, jitNN, Quarkus</sub></td>
 <td width="33%" valign="top"><a href="https://github.com/kotselidis/big-jar-bang"><img src="media/big-jar-bang.jpg" alt="Big Jar Bang"></a><br><b><a href="https://github.com/kotselidis/big-jar-bang">Big Jar Bang</a></b><br>The first milliseconds of a Java virtual machine, as a universe<br><sub>TornadoVM, jinfer, Quarkus</sub></td>
 <td width="33%" valign="top"><a href="https://github.com/kotselidis/baby1948"><img src="media/baby1948.jpg" alt="Baby1948"></a><br><b><a href="https://github.com/kotselidis/baby1948">Baby1948</a></b><br>Program the computer of 1948, then zoom out to a million of them<br><sub>TornadoVM, jinfer, Quarkus</sub></td>
-<td width="33%" valign="top"><a href="https://github.com/mikepapadim/watch-it-learn"><img src="media/watch-it-learn.jpg" alt="Watch It Learn"></a><br><b><a href="https://github.com/mikepapadim/watch-it-learn">Watch It Learn</a></b><br>Two neural networks learn a picture by heart while you watch<br><sub>TornadoVM, jitNN, Quarkus</sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/watch-it-learn"><img src="media/watch-it-learn.jpg" alt="Watch It Learn"></a><br><b><a href="https://github.com/mikepapadim/watch-it-learn">Watch It Learn</a></b><br>Two neural networks learn a picture by heart while you watch<br><sub>TornadoVM, jitNN, Quarkus</sub></td>
 <td width="33%" valign="top"><a href="https://github.com/mikepapadim/boundary-battle"><img src="media/boundary-battle.jpg" alt="Boundary Battle"></a><br><b><a href="https://github.com/mikepapadim/boundary-battle">Boundary Battle</a></b><br>Six methods of machine learning colour in your dots<br><sub>TornadoVM, jitNN, Quarkus</sub></td>
 <td width="33%" valign="top"><a href="https://github.com/mikepapadim/tiny-digits"><img src="media/tiny-digits.jpg" alt="Tiny Digits"></a><br><b><a href="https://github.com/mikepapadim/tiny-digits">Tiny Digits</a></b><br>One short Java method that reads your handwriting<br><sub>TornadoVM, jitNN, Quarkus</sub></td>
 </tr>
@@ -321,6 +322,15 @@ jbang anycity@mikepapadim/any-city
 
 <sub>**Linux + NVIDIA** · 2.7 GB more for times and views in plain words · TornadoVM, Hardwood, jitNN, jinfer, Quarkus</sub>
 
+**[Manchester since 1650](https://github.com/kotselidis/manchester)**<br>
+A film and a drive through 370 years of one city. It rises from old maps and laser measurements, and a narrator tells of its people, from the Romans to graphene. Go down into the streets, drive around, and look through a lens into another time. The walls are drawn, and the demo says what is mapped, measured or a guess.
+
+```bash
+jbang manchester@kotselidis/manchester
+```
+
+<sub>**Mac** · about 240 MB at the first start · TornadoVM, jitNN, jinfer, Quarkus</sub>
+
 **[Ask the City](https://github.com/mikepapadim/ask-the-city)**<br>
 A year of New York by taxi, 43 million trips. Ask "late airport trips with big tips", and the city lights up and answers. The language model only turns your question into a filter; every number is counted from the trips.
 
@@ -466,4 +476,4 @@ Built something with one of these projects? Open a pull request that adds it to 
 
 ## License
 
-This list is under the [Apache License 2.0](LICENSE). Each demo has its own license; see its repository. The picture of Baby1948 contains a [photo of the replica in Manchester](https://commons.wikimedia.org/wiki/File:SSEM_Manchester_museum_close_up.jpg) by Parrot of Doom, changed, and is under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+This list is under the [Apache License 2.0](LICENSE). Each demo has its own license; see its repository. The picture of Baby1948 contains a [photo of the replica in Manchester](https://commons.wikimedia.org/wiki/File:SSEM_Manchester_museum_close_up.jpg) by Parrot of Doom, changed, and is under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The picture of Manchester since 1650 uses maps © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), a map of 1888–89 by the Ordnance Survey, reproduced with the permission of the [National Library of Scotland](https://maps.nls.uk/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), changed), and heights © Environment Agency ([Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)); [all sources](https://github.com/kotselidis/manchester#data) are in its repository.
