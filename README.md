@@ -62,6 +62,7 @@ Click a picture to open the project. The commands that start them are [further d
 <tr>
 <td width="33%" valign="top"><a href="https://github.com/kotselidis/six-hops"><img src="media/six-hops.jpg" alt="Six Hops"></a><br><b><a href="https://github.com/kotselidis/six-hops">Six Hops</a></b><br>Ask for something, and fly along the way a vector search takes to find it<br><sub>TornadoVM, JVector, jitNN, Quarkus</sub></td>
 <td width="33%" valign="top"><a href="https://github.com/kotselidis/forget-me"><img src="media/forget-me.jpg" alt="Forget Me"></a><br><b><a href="https://github.com/kotselidis/forget-me">Forget Me</a></b><br>Delete yourself from a table, and see what its files still know<br><sub>TornadoVM, Apache Iceberg, Quarkus</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/kotselidis/keep-the-lights-on"><img src="media/keep-the-lights-on.jpg" alt="Keep the Lights On"></a><br><b><a href="https://github.com/kotselidis/keep-the-lights-on">Keep the Lights On</a></b><br>Run Britain's power grid for a day, with a forecast that says how sure it is<br><sub>TornadoVM, jitCast, Quarkus</sub></td>
 </tr>
 </table>
 
@@ -417,6 +418,15 @@ jbang forget@kotselidis/forget-me
 ```
 
 <sub>**Mac** · no data to download, 3 GB of free disk space · TornadoVM, Apache Iceberg, Quarkus</sub>
+
+**[Keep the Lights On](https://github.com/kotselidis/keep-the-lights-on)**<br>
+Read tomorrow's forecast, choose how many power stations to start, and then a real day of 2026 plays out. The forecast follows while you change the wind, the sun and the temperature. Start too few stations, and parts of Britain go dark on the map.
+
+```bash
+jbang lights@kotselidis/keep-the-lights-on
+```
+
+<sub>**Mac** · 330 MB at the first start · TornadoVM, jitCast, Quarkus</sub>
 
 ## Minecraft mod
 
