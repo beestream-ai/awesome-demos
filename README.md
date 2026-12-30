@@ -502,6 +502,10 @@ The older ones need the TornadoVM version of their time.
 - **[flink-jitsql](https://github.com/beestream-ai/flink-jitsql)** - Runs parts of ordinary Flink SQL on the GPU, with no change to the query.
 - **[spark-jitudf](https://github.com/beestream-ai/spark-jitudf)** - Compiles your own Spark functions for the GPU, also those with loops.
 
+## Demos without an installation
+
+- **[demo-to-go](https://github.com/kotselidis/demo-to-go)** - Turns a TornadoVM demo with a web page into a site that runs in the browser alone. Visitors need no server, no Java and no installation: the kernels run on their graphics card through WebGPU, and the rest of the Java runs as JavaScript. Not every demo can go. The tool first says what stands in the way, and the finished page tells visitors what is different. To see a result, open [Baby1948 in the browser](https://kotselidis.net/baby1948-web/). You need a browser with WebGPU, such as a current Chrome.
+
 ## Contributing
 
 Built something with one of these projects? Open a pull request that adds it to the section that fits. Say in two or three sentences what people see and what they can do, then where you tested it, what it downloads, and which projects it uses. If it has a page to look at, add a tile too: a picture of 640 × 360 in `media/`.
