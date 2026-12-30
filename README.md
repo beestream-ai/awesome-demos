@@ -61,6 +61,7 @@ Click a picture to open the project. The commands that start them are [further d
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="https://github.com/kotselidis/six-hops"><img src="media/six-hops.jpg" alt="Six Hops"></a><br><b><a href="https://github.com/kotselidis/six-hops">Six Hops</a></b><br>Ask for something, and fly along the way a vector search takes to find it<br><sub>TornadoVM, JVector, jitNN, Quarkus</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/kotselidis/forget-me"><img src="media/forget-me.jpg" alt="Forget Me"></a><br><b><a href="https://github.com/kotselidis/forget-me">Forget Me</a></b><br>Delete yourself from a table, and see what its files still know<br><sub>TornadoVM, Apache Iceberg, Quarkus</sub></td>
 </tr>
 </table>
 
@@ -407,6 +408,15 @@ jbang hops@kotselidis/six-hops
 ```
 
 <sub>**Mac** · 746 MB at the first start · TornadoVM, JVector, jitNN, Quarkus</sub>
+
+**[Forget Me](https://github.com/kotselidis/forget-me)**<br>
+A delete in a data lake deletes nothing. Write your name into an Apache Iceberg table with 16.8 million orders, delete yourself, and let the GPU read every byte on the disk: your name is still there. Then erase it step by step, until nothing is left.
+
+```bash
+jbang forget@kotselidis/forget-me
+```
+
+<sub>**Mac** · no data to download, 3 GB of free disk space · TornadoVM, Apache Iceberg, Quarkus</sub>
 
 ## Minecraft mod
 
